@@ -47,44 +47,41 @@
 
   <!-- ANNOUNCEMENT BAR -->
   <div class="announcement-bar">
-    <span>Crochet &amp; knitted fabric manufacturer — Surat, India</span>
-    <span>·</span>
-    <a href="contact.html">Request samples</a>
-    <span>·</span>
-    <a href="tel:+919993822323">+91 99938 22323</a>
+    <span>Crochet, warp-knit, Raschel-knit &amp; lace fabric development</span>
+    <span class="announcement-note">Based in Surat, Gujarat · Serving India and international markets</span>
   </div>
 
   <!-- HEADER -->
   <header class="site-header">
-    <a href="index.html" class="wordmark">
+    <a href="index.html" class="wordmark" aria-label="Novel Knitts home">
       <div class="wordmark-logo"><img src="logo.png" alt="Novel Knitts Logo"/></div>
       <div class="wordmark-copy">
-        <strong>Novel Knitts</strong>
-        <small>Private Limited</small>
+        <strong>NOVEL KNITTS</strong>
+        <small>TEXTILES · INDIA</small>
       </div>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
+      <a href="about.html">About</a>
       <a href="products.html" class="active" aria-current="page">Products</a>
+      <a href="profile.html">Company profile</a>
       <a href="directors.html">Directors</a>
       <a href="media.html">Media</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a href="contact.html" class="header-cta">Get in Touch →</a>
+    <a href="contact.html" class="header-cta">Discuss your requirements ↗</a>
     <details class="mobile-navigation" id="mobileNav">
-      <summary aria-label="Open menu">
-        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor" aria-hidden="true">
-          <rect width="18" height="2"/><rect y="5" width="18" height="2"/><rect y="10" width="18" height="2"/>
-        </svg>
+      <summary aria-label="Open navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </summary>
       <nav aria-label="Mobile navigation">
         <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
+        <a href="about.html">About</a>
         <a href="products.html" class="active" aria-current="page">Products</a>
+        <a href="profile.html">Company profile</a>
         <a href="directors.html">Directors</a>
-        <a href="media.html">Media &amp; Press</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </details>
   </header>
@@ -170,9 +167,11 @@
 }
 </script>
 
-<section class="page-hero bg-dark">
-  <div class="container">
-    <p class="section-tag" style="color:var(--silver)">Products &amp; Applications</p>
+<section class="page-hero bg-dark" style="position:relative;min-height:300px;display:flex;align-items:flex-end;overflow:hidden;">
+  <img src="knit-texture-hero.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.4;pointer-events:none;"/>
+  <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,29,45,0.4) 0%,rgba(16,29,45,0.82) 100%);"></div>
+  <div class="container" style="position:relative;z-index:2;padding-bottom:48px;">
+    <p class="section-tag" style="color:rgba(255,255,255,0.5)">Products &amp; Applications</p>
     <h1 class="page-hero-title">Crochet &amp; Knitted Fabrics</h1>
     <p class="page-hero-desc">Hand-crochet, machine-made crochet knit, warp-knit, Raschel knit, and lace fabrics — developed and manufactured in Surat, India.</p>
   </div>
@@ -436,17 +435,19 @@
 
   <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="footer-brand">Novel Knitts Private Limited</div>
+    <a class="footer-wordmark" href="index.html" aria-label="Novel Knitts home">
+      <img class="footer-wordmark-logo" src="logo.png" alt="" width="38" height="34"/>
+      <span class="footer-wordmark-copy"><strong>NOVEL KNITTS</strong><small>TEXTILES · INDIA</small></span>
+    </a>
     <nav class="footer-nav" aria-label="Footer navigation">
-      <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="products.html">Products</a>
-      <a href="profile.html">Profile</a>
+      <a href="profile.html">Company profile</a>
       <a href="directors.html">Directors</a>
       <a href="media.html">Media</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <p class="footer-copy">© 2026 Novel Knitts Pvt. Ltd. All rights reserved.</p>
+    <span>Machine-made and hand crochet, warp-knit, Raschel-knit, and lace fabrics · Surat, India.</span>
   </footer>
 
   <script>
