@@ -318,8 +318,27 @@
   </svg>
 </a>
 <script>
-  let cat = 'home-textiles';
-  let sub = 'curtains';
+  // Read ?cat= from URL to auto-open correct tab
+  const _urlCat = new URLSearchParams(window.location.search).get('cat');
+  let cat = (_urlCat && ['home-textiles','garments','technical','accessories'].includes(_urlCat)) ? _urlCat : 'home-textiles';
+
+  // Default first subtab per category
+  const _defaultSub = {'home-textiles':'curtains','garments':'mens','technical':'technical','accessories':'muffler-scarf-stole'};
+  let sub = _defaultSub[cat] || 'curtains';
+
+  // Apply active class on load
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.prod-tab').forEach(t => {
+      t.classList.toggle('active', t.dataset.cat === cat);
+    });
+    document.querySelectorAll('.prod-subtabs').forEach(s => {
+      s.style.display = s.id === 'subtabs-' + cat ? 'flex' : 'none';
+    });
+    const activeSub = document.querySelector('#subtabs-' + cat + ' .prod-subtab');
+    if (activeSub) { activeSub.classList.add('active'); sub = activeSub.dataset.sub; }
+    // Scroll to gallery
+    if (_urlCat) { setTimeout(() => { document.getElementById('productGrid').scrollIntoView({behavior:'smooth', block:'start'}); }, 400); }
+  });
 
   const hasSubs = {
     'home-textiles': true,
